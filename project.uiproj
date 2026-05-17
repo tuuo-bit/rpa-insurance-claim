@@ -1,0 +1,6 @@
+{
+  "Name": "InsuranceClaimAgent",
+  "ProjectType": "Process",
+  "Description": "Simple Checks for Binary Verdict",
+  "MainFile": "Main.xaml"
+}
